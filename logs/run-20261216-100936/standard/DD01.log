@@ -1,0 +1,12 @@
+Writer 0: sent=12300571, matched=12300571, missing=0, duplicate=0, short_write=0, duration=65.37s
+Writer 1: sent=12313169, matched=12313169, missing=0, duplicate=0, short_write=0, duration=65.37s
+Writer 2: sent=12216022, matched=12216022, missing=0, duplicate=0, short_write=0, duration=65.37s
+Writer 3: sent=12240316, matched=12240316, missing=0, duplicate=0, short_write=0, duration=65.37s
+Reader 0: received=12140812, invalid=0, short_reads=0, early_eof=0, duration=65.37s
+Reader 1: received=12367585, invalid=0, short_reads=0, early_eof=0, duration=65.37s
+Reader 2: received=12223354, invalid=0, short_reads=0, early_eof=0, duration=65.37s
+Reader 3: received=12338327, invalid=0, short_reads=0, early_eof=0, duration=65.37s
+Tong (65.37s): sent=49070078, received=49070078, missing=0, duplicate=0, invalid=0, short_reads=0, short_writes=0
+[DD01] PASS
+
+Ma thoat = 0

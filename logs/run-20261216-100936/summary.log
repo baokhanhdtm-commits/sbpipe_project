@@ -1,0 +1,24 @@
+========== KET QUA KIEM THU SBPIPE ==========
+Thu muc log : /home/student/BTL/sbpipe_project/logs/run-20261216-100936
+
+TEST       STANDARD     FAULTY
+HV01       PASS         PASS
+HV02       PASS         PASS
+HV03       PASS         PASS
+HV04       PASS         PASS
+HV05       PASS         PASS
+HV06       PASS         FAIL
+HV07       PASS         PASS
+HV08       PASS         PASS
+HV09       PASS         PASS
+HV10       PASS         PASS
+HV11       PASS         PASS
+DD01       PASS         FAIL
+DD02       PASS         PASS
+
+DEFAULT_CAP : PASS
+STANDARD    : PASS
+FAULTY      : DETECTED (HV06,DD01)
+DD03        : PASS
+
+[OVERALL] PASS

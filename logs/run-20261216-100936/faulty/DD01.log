@@ -1,0 +1,12 @@
+Writer 0: sent=31451, matched=22268, missing=9183, duplicate=9677, short_write=0, duration=65.27s
+Writer 1: sent=31452, matched=22188, missing=9264, duplicate=9300, short_write=0, duration=65.27s
+Writer 2: sent=31450, matched=22057, missing=9393, duplicate=9134, short_write=0, duration=65.27s
+Writer 3: sent=31494, matched=22185, missing=9309, duplicate=9038, short_write=0, duration=65.27s
+Reader 0: received=31537, invalid=0, short_reads=0, early_eof=0, duration=65.27s
+Reader 1: received=30741, invalid=0, short_reads=0, early_eof=0, duration=65.27s
+Reader 2: received=32029, invalid=0, short_reads=0, early_eof=0, duration=65.27s
+Reader 3: received=31540, invalid=0, short_reads=0, early_eof=0, duration=65.27s
+Tong (65.27s): sent=125847, received=125847, missing=37149, duplicate=37149, invalid=0, short_reads=0, short_writes=0
+[DD01] FAIL - Sai lech du lieu
+
+Ma thoat = 1

@@ -1,0 +1,61 @@
+make: Entering directory '/home/student/BTL/sbpipe_project/driver'
+make -C "/lib/modules/7.0.0-48-generic/build" M="/home/student/BTL/sbpipe_project/driver" clean
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/student/BTL/sbpipe_project/driver'
+make[2]: Leaving directory '/home/student/BTL/sbpipe_project/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/student/BTL/sbpipe_project/driver'
+make: Entering directory '/home/student/BTL/sbpipe_project/driver'
+make -C "/lib/modules/7.0.0-48-generic/build" M="/home/student/BTL/sbpipe_project/driver" CC="x86_64-linux-gnu-gcc" modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/student/BTL/sbpipe_project/driver'
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/student/BTL/sbpipe_project/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/student/BTL/sbpipe_project/driver'
+make: Entering directory '/home/student/BTL/sbpipe_project/faulty'
+make -C "/lib/modules/7.0.0-48-generic/build" M="/home/student/BTL/sbpipe_project/faulty" clean
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/student/BTL/sbpipe_project/faulty'
+make[2]: Leaving directory '/home/student/BTL/sbpipe_project/faulty'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/student/BTL/sbpipe_project/faulty'
+make: Entering directory '/home/student/BTL/sbpipe_project/faulty'
+make -C "/lib/modules/7.0.0-48-generic/build" M="/home/student/BTL/sbpipe_project/faulty" CC="x86_64-linux-gnu-gcc" modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/student/BTL/sbpipe_project/faulty'
+  CC [M]  sbpipe_faulty.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe_faulty.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe_faulty.ko
+  BTF [M] sbpipe_faulty.ko
+Skipping BTF generation for sbpipe_faulty.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/student/BTL/sbpipe_project/faulty'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/student/BTL/sbpipe_project/faulty'
+make: Entering directory '/home/student/BTL/sbpipe_project/tests'
+rm -f HV01 HV02 HV03 HV04 HV05 HV06 HV07 HV08 HV09 HV10 HV11 DD01 DD02 DD03
+make: Leaving directory '/home/student/BTL/sbpipe_project/tests'
+make: Entering directory '/home/student/BTL/sbpipe_project/tests'
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV01.c -o HV01
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV02.c -o HV02
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV03.c -o HV03
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV04.c -o HV04
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV05.c -o HV05
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV06.c -o HV06
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV07.c -o HV07
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV08.c -o HV08
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV09.c -o HV09
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV10.c -o HV10
+gcc -O2 -Wall -Wextra -Werror -std=c11 HV11.c -o HV11
+gcc -O2 -Wall -Wextra -Werror -std=c11 -pthread DD01.c -o DD01
+gcc -O2 -Wall -Wextra -Werror -std=c11 DD02.c -o DD02
+gcc -O2 -Wall -Wextra -Werror -std=c11 DD03.c -o DD03
+make: Leaving directory '/home/student/BTL/sbpipe_project/tests'

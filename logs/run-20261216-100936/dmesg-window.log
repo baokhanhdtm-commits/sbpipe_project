@@ -1,0 +1,50 @@
+[26887.855759] sbpipe: registered 2 devices (major=239, capacity=4096)
+[26887.881670] sbpipe: unregistered devices
+[26887.918843] sbpipe: registered 2 devices (major=239, capacity=64)
+[26887.967329] sbpipe: unregistered devices
+[26888.006900] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.068793] sbpipe: unregistered devices
+[26888.112117] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.176009] sbpipe: unregistered devices
+[26888.215427] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.252937] sbpipe: unregistered devices
+[26888.288893] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.347710] sbpipe: unregistered devices
+[26888.385417] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.495658] sbpipe: unregistered devices
+[26888.534079] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.569062] sbpipe: unregistered devices
+[26888.606793] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.682939] sbpipe: unregistered devices
+[26888.721758] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.753395] sbpipe: unregistered devices
+[26888.795885] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.885332] sbpipe: unregistered devices
+[26888.926032] sbpipe: registered 2 devices (major=239, capacity=64)
+[26888.953932] sbpipe: unregistered devices
+[26888.998290] sbpipe: registered 2 devices (major=239, capacity=4096)
+[26954.434630] sbpipe: unregistered devices
+[26954.479592] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26954.510963] sbpipe_faulty: unregistered (staging_collisions=0)
+[26954.550048] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26954.603420] sbpipe_faulty: unregistered (staging_collisions=0)
+[26954.644996] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26954.703393] sbpipe_faulty: unregistered (staging_collisions=0)
+[26954.753857] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26954.786044] sbpipe_faulty: unregistered (staging_collisions=0)
+[26954.818041] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26954.877991] sbpipe_faulty: unregistered (staging_collisions=0)
+[26954.911075] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.018189] sbpipe_faulty: unregistered (staging_collisions=1)
+[26955.064458] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.104487] sbpipe_faulty: unregistered (staging_collisions=0)
+[26955.147877] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.234197] sbpipe_faulty: unregistered (staging_collisions=0)
+[26955.276336] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.309616] sbpipe_faulty: unregistered (staging_collisions=0)
+[26955.338020] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.425627] sbpipe_faulty: unregistered (staging_collisions=0)
+[26955.459603] sbpipe_faulty: registered 2 devices (major=239, capacity=64)
+[26955.482918] sbpipe_faulty: unregistered (staging_collisions=0)
+[26955.535988] sbpipe_faulty: registered 2 devices (major=239, capacity=4096)
+[27020.851480] sbpipe_faulty: unregistered (staging_collisions=37149)
